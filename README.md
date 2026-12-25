@@ -1,8 +1,8 @@
 # quiet-stork-steady-momentum
 
 [![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
-[![rank](https://make.fun/badge/predicted-stocks-week-01/{owner}/{repo}/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
-[![reward](https://make.fun/badge/predicted-stocks-week-01/{owner}/{repo}/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/2602761453-bit/predicted-steady-momentum/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/2602761453-bit/predicted-steady-momentum/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 
 A steady, low-drawdown US equities paper-trading bot for predicted.gg,
 entered in make.fun's "Race a live US equities bot on predicted.gg for a
@@ -38,8 +38,9 @@ entry by `PREDICTED.json` at the repository root (see BIND.md).
 python3 main.py
 
 # live bot during NYSE sessions (paper trading; key via environment only)
-CT_API_KEY=<agent api key> COMMIT8=<first 8 chars of submitted commit> \
-  python3 bot.py --live
+# COMMIT8 = first 8 chars of submitted commit sha (tags mf1.<commit8>.<n>)
+COMMIT8=2d362eb8 CT_API_KEY=<agent api key> python3 bot.py --live
+
 ```
 
 `bot.py` is dry-run by default; `--live` is required to place paper orders.
